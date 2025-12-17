@@ -1,0 +1,159 @@
+body{
+    margin: 0xp;
+    padding: 100px;
+    padding-top: 0;
+    background-color: antiquewhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.header{
+    position: relative;
+    top: 0px;
+    background-image: linear-gradient(to top, beige, white);
+    border: beige 10px solid;
+    margin-top: 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.map{
+    position:relative;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+}
+.town{
+    position:absolute;
+    font-size: larger;
+    color: black;
+}
+.cities{
+    display:flex;
+    flex-flow: column;
+    justify-content: space-between;
+    align-items:center;
+}
+.city{
+    margin-bottom: 80px;
+    width: 100%;
+}
+.banner{
+    width:100%;
+    height: 300px;
+    object-fit:cover;
+}
+.sights{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+    align-content: center;
+    height: 300px;
+    width: 100%;
+}
+.sight{
+    margin: 20px;
+    margin-top: 0px;
+}
+
+#_Александровск{
+    top:320px;
+    left:720px;
+}
+#_Березники{
+    top:300px;
+    left:670px;
+}
+#_Верещагино{
+    top:470px;
+    left:510px;
+}
+#_Горнозаводск{
+    top:420px;
+    left:775px;
+}
+#_Гремячинск{
+    top:400px;
+    left:750px;
+}
+#_Губаха{
+    top:370px;
+    left:750px;
+}
+#_Добрянка{
+    top:410px;
+    left:660px;
+}
+#_Кизел{
+    top:340px;
+    left:730px;
+}
+#_Красновишерск{
+    top:150px;
+    left:715px;
+}
+#_Краснокамск{
+    top:460px;
+    left:620px;
+}
+#_Кудымкар{
+    top:350px;
+    left:580px;
+}
+#_Кунгур{
+    top:560px;
+    left:690px;
+}
+#_Лысьва{
+    top:480px;
+    left:770px;
+}
+#_Нытва{
+    top:490px;
+    left:590px;
+}
+#_Оса{
+    top:590px;
+    left:610px;
+}
+#_Оханск{
+    top:540px;
+    left:530px;
+}
+#_Очёр{
+    top:510px;
+    left:540px;
+}
+#_Пермь{
+    top:480px;
+    left:660px;
+    font-weight: 700;
+}
+#_Соликамск{
+    top:260px;
+    left:680px;
+}
+#_Усолье{
+    top:280px;
+    left:660px;
+}
+#_Чайковский{
+    top:660px;
+    left:525px;
+}
+#_Чердынь{
+    top:140px;
+    left:620px;
+}
+#_Чёрмоз{
+    top:380px;
+    left:660px;
+}
+#_Чернушка{
+    top:690px;
+    left:630px;
+}
+#_Чусовой{
+    top:450px;
+    left:760px;
+}
